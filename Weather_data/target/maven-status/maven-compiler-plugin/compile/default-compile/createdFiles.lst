@@ -1,0 +1,5 @@
+com\example\Weather_data\Entity\weatherentity.class
+com\example\Weather_data\Repository\weatherrepository.class
+com\example\Weather_data\WeatherDataApplication.class
+com\example\Weather_data\Controller\weathercontroller.class
+com\example\Weather_data\Service\weatherservice.class
